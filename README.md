@@ -1,30 +1,26 @@
 # Editor de AMV
 
-Editor de video para hacer AMV y edits desde el celular. Es gratis, sin anuncios y sin marca de agua.
+Editor de video gratis para hacer AMV y edits desde el celular. Sin anuncios y sin marca de agua.
 
-**Abrir el editor:** https://centehusunagi-web.github.io/editor-amv/
+- **Abrir en el navegador:** https://centehusunagi-web.github.io/Editor-AMV/
+- **Bajar la app para Android (10 o más nuevo):** https://centehusunagi-web.github.io/Editor-AMV/Editor-AMV.apk
 
-## Qué hace
+## Michi, el gato editor
 
-- Corta tus videos y fotos en una línea de tiempo.
-- Encuentra el ritmo de la canción y ajusta los cortes a los golpes.
-- "Armar solo" elige escenas y las corta con la música.
-- Velocidad, velocity, zoom, sacudida, glitch, flash, color y texto animado.
-- Exporta en MP4, en 720p o 1080p.
+Pásale tus videos y una canción y pídele el edit con tus palabras: "hazme un edit romántico de 30 segundos". Mira los videos, busca dónde explota la canción, elige escenas y corta sobre los golpes. Después le pides cambios: "más rápido", "sin temblor", "cambia la escena 3", "pon 'Te amo' al final", "guárdalo en 1080".
 
-## Privacidad
+Trabaja dentro del celular con reglas de edición, sin internet. Los videos no se suben a ningún lado.
 
-Los videos y la música no se suben a internet. Se editan y se guardan solo en tu dispositivo.
+## A mano
 
-## Instalarlo como app
-
-Abre el editor en Chrome y toca **Instalar como app**. Después funciona también sin internet.
+Línea de tiempo, cortes al ritmo, velocity, transiciones, efectos, color, texto animado y exportación en MP4 hasta 1080p y 60 cuadros.
 
 ## Archivos
 
-| Archivo | Para qué sirve |
+| Archivo | Qué es |
 | --- | --- |
 | `index.html` | El editor completo |
-| `manifest.json` | Nombre e ícono de la app |
-| `sw.js` | Lo hace funcionar sin internet |
-| `icono.png` | Ícono |
+| `Editor-AMV.apk` | La app para Android |
+| `sw.js`, `manifest.json`, `icono.png` | Para que la página abra sin internet |
+
+Si cambias `index.html`, sube el número de `VERSION` en `sw.js`.

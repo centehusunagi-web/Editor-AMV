@@ -1,5 +1,5 @@
 // Permite abrir el editor sin internet. Si cambias index.html, sube el numero de VERSION.
-const VERSION = 'editor-amv-1';
+const VERSION = 'editor-amv-2';
 const ARCHIVOS = ['./', './index.html', './manifest.json', './icono.png'];
 
 self.addEventListener('install', e => {

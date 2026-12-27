@@ -26,6 +26,16 @@ Trabaja dentro de tu equipo con reglas de edición, sin internet. Los videos no 
 
 No puede sacar subtítulos que ya están pegados en la imagen ni escribirlos escuchando el audio.
 
+## Seguir un edit en otro equipo
+
+Cada equipo guarda sus propios proyectos. Para pasar uno a otro celular o a la compu:
+
+1. En **Proyecto** toca **Pasar a otro equipo** y elige con los videos o sin ellos. Queda un archivo que se llama `Proyecto` y termina en `.zip`.
+2. Mándalo al otro equipo por Quick Share, WhatsApp, un cable o la nube.
+3. Allá abre el editor, toca **Proyecto**, después **Traer de otro equipo**, y elige ese archivo.
+
+Llega todo: los cortes, la música, los textos, los subtítulos y lo que Michi ya había mirado. Si allá había un proyecto con el mismo nombre, se quedan los dos y el nuevo lleva un 2. El archivo también sirve como copia de seguridad, y es un `.zip` común: en la compu se pueden sacar los videos de adentro.
+
 ## A mano
 
 Línea de tiempo, cortes al ritmo, velocity, cámara al revés, 24 efectos, 24 transiciones, 20 filtros, nieve, pétalos y otras partículas, texto animado, efectos de sonido, partes guardadas, varios proyectos y exportación en MP4 hasta 1080p y 60 cuadros.
@@ -39,6 +49,7 @@ No hay cuentas, servidor ni base de datos: los videos y los proyectos quedan en 
 | Solo corre el programa del editor | `index.html` lleva escrita la huella de su propio programa, y el navegador no corre ningún otro que se cuele en la página. |
 | No se conecta con otros sitios | La página solo puede pedir sus propios archivos, y las letras viajan adentro. La app de Android no tiene permiso para usar internet. |
 | Un archivo no puede traer código | Los nombres, los subtítulos y los textos se limpian antes de mostrarse. |
+| Un proyecto de otro equipo no trae sorpresas | Se revisa dato por dato antes de abrirlo, nunca reemplaza lo que ya tienes, y si llegó roto o incompleto te lo dice. |
 | Un archivo trampa no lo traba | Hay un límite de tamaño para fotos, canciones, subtítulos e índices, y lo comprimido se corta si no termina nunca. |
 | El traductor es el original | Se compara con su huella cada vez que se carga. |
 | No se puede meter en otra página | Ahí no arranca, para que nadie te engañe con toques escondidos. |
@@ -49,7 +60,7 @@ En **Proyecto, Seguridad** el editor se ataca a sí mismo en el momento y muestr
 Todo esto cuida el editor, no la cuenta donde está guardado: quien entre a tu GitHub podría cambiar los archivos. Activa ahí la verificación en dos pasos.
 
 Huella SHA-256 de `Editor-AMV.apk`, para comprobar que es la original:
-<!--apk-->`561530b8258c5a56ac656d55ae628fb2532598befcb87658d4e626167f7477f8`
+<!--apk-->`31162394f4ce201d7c2eeca6cd09c7317cf6aa25c5fef0a8e8ebcc8fd6c68d7e`
 
 Firma de la app: <!--cert-->`057803d74f41e425cc33205e58afebd81d5a2012db417a4b7a996d965a6b5232`. Android no deja instalar encima una app que tenga otra firma.
 
@@ -62,7 +73,7 @@ Firma de la app: <!--cert-->`057803d74f41e425cc33205e58afebd81d5a2012db417a4b7a9
 | `Editor-AMV.apk` | La app para Android |
 | `sw.js`, `manifest.json`, `icono.png` | Para instalarlo y que abra sin internet |
 
-Si cambias `index.html`, sube el número de `VERSION` en `sw.js`.
+Con internet se abre siempre el último `index.html` que subiste; sin internet, el último que se abrió. No hace falta tocar `sw.js`.
 Si cambias algo dentro de su `<script>`, cambia también la huella `sha256-…` que está al principio del archivo. Hasta que coincida la página no arranca, y la consola del navegador (F12) te muestra la nueva.
 
 ## Créditos

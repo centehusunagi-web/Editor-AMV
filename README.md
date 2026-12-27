@@ -30,6 +30,29 @@ No puede sacar subtítulos que ya están pegados en la imagen ni escribirlos esc
 
 Línea de tiempo, cortes al ritmo, velocity, cámara al revés, 24 efectos, 24 transiciones, 20 filtros, nieve, pétalos y otras partículas, texto animado, efectos de sonido, partes guardadas, varios proyectos y exportación en MP4 hasta 1080p y 60 cuadros.
 
+## Seguridad
+
+No hay cuentas, servidor ni base de datos: los videos y los proyectos quedan en tu equipo. Además:
+
+| Protección | Cómo funciona |
+| --- | --- |
+| Solo corre el programa del editor | `index.html` lleva escrita la huella de su propio programa, y el navegador no corre ningún otro que se cuele en la página. |
+| No se conecta con otros sitios | La página solo puede pedir sus propios archivos, y las letras viajan adentro. La app de Android no tiene permiso para usar internet. |
+| Un archivo no puede traer código | Los nombres, los subtítulos y los textos se limpian antes de mostrarse. |
+| Un archivo trampa no lo traba | Hay un límite de tamaño para fotos, canciones, subtítulos e índices, y lo comprimido se corta si no termina nunca. |
+| El traductor es el original | Se compara con su huella cada vez que se carga. |
+| No se puede meter en otra página | Ahí no arranca, para que nadie te engañe con toques escondidos. |
+| Cámara, micrófono y ubicación | Apagados. El dictado de la app lo hace Android. |
+
+En **Proyecto, Seguridad** el editor se ataca a sí mismo en el momento y muestra si aguanta. En la app de Android, ahí también puedes hacer que pida tu huella o la clave del teléfono para abrirse.
+
+Todo esto cuida el editor, no la cuenta donde está guardado: quien entre a tu GitHub podría cambiar los archivos. Activa ahí la verificación en dos pasos.
+
+Huella SHA-256 de `Editor-AMV.apk`, para comprobar que es la original:
+<!--apk-->`561530b8258c5a56ac656d55ae628fb2532598befcb87658d4e626167f7477f8`
+
+Firma de la app: <!--cert-->`057803d74f41e425cc33205e58afebd81d5a2012db417a4b7a996d965a6b5232`. Android no deja instalar encima una app que tenga otra firma.
+
 ## Archivos
 
 | Archivo | Qué es |
@@ -40,7 +63,10 @@ Línea de tiempo, cortes al ritmo, velocity, cámara al revés, 24 efectos, 24 t
 | `sw.js`, `manifest.json`, `icono.png` | Para instalarlo y que abra sin internet |
 
 Si cambias `index.html`, sube el número de `VERSION` en `sw.js`.
+Si cambias algo dentro de su `<script>`, cambia también la huella `sha256-…` que está al principio del archivo. Hasta que coincida la página no arranca, y la consola del navegador (F12) te muestra la nueva.
 
 ## Créditos
 
 `traductor.bin` contiene, sin cambios, el motor [Bergamot Translator](https://github.com/browsermt/bergamot-translator) y el modelo inglés-español de [Firefox Translations](https://github.com/mozilla/firefox-translations), los dos con licencia [MPL 2.0](https://www.mozilla.org/MPL/2.0/).
+
+Las letras van dentro de `index.html`: Barlow Semi Condensed, Anton, Bangers, Dela Gothic One, Caveat, Pacifico, Cinzel, Orbitron, Creepster, Press Start 2P y Shippori Mincho, con licencia [SIL OFL 1.1](https://openfontlicense.org), y Permanent Marker, con licencia [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). Los nombres de sus autores están escritos dentro de cada letra.

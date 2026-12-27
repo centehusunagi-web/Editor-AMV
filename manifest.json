@@ -1,15 +1,34 @@
 {
   "name": "Editor de AMV",
   "short_name": "Editor AMV",
-  "description": "Editor de video gratis para hacer AMV desde el celular, sin anuncios ni marca de agua.",
+  "description": "Editor de video gratis para hacer AMV en el celular, la tablet o la compu, con un gato que edita. Sin anuncios ni marca de agua.",
   "lang": "es",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
   "background_color": "#0c0d11",
   "theme_color": "#0c0d11",
+  "categories": [
+    "photo",
+    "entertainment"
+  ],
   "icons": [
-    { "src": "icono.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icono.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icono.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icono.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }

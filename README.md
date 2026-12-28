@@ -13,13 +13,18 @@ Pásale tus videos y una canción y pídele el edit con tus palabras: "hazme un 
 
 **Recuerda partes de los videos:** "guarda esta parte", "guarda del 1:20 al 1:35 del video 2", "usa mis partes", "no uses el opening, del 1:20 al 2:50". También recuerda dónde quedaste en cada capítulo.
 
-**Sabe de anime:** lleva adentro una lista de 36.921 títulos de anime, con sus temporadas, películas y especiales, y cómo se llaman en japonés, inglés y muchos en español. Dile "hazme un amv de Jujutsu Kaisen", "es de Your Name" o el nombre de un personaje conocido, y elige el estilo, los colores y los efectos que le van. Si el archivo trae el nombre, se da cuenta solo. También puedes preguntarle "¿cuántos capítulos tiene Naruto?", "recomiéndame un anime de carreras", "animes parecidos a Death Note" o "¿qué es un scenepack?". No reconoce el anime mirando la imagen, y los títulos para adultos no están en la lista.
+**Sabe de anime:** lleva adentro una lista de 36.921 títulos de anime, con sus temporadas, películas y especiales, y cómo se llaman en japonés, inglés y muchos en español. Dile "hazme un amv de Jujutsu Kaisen", "es de Your Name" o el nombre de un personaje conocido, y elige el estilo, los colores y los efectos que le van. También puedes preguntarle "¿cuántos capítulos tiene Naruto?", "recomiéndame un anime de carreras", "animes parecidos a Death Note" o "¿qué es un scenepack?". Los títulos para adultos no están en la lista.
+
+**Reconoce el anime mirando:** pásale un video, o toca "Reconocer una imagen" y elige una captura, y te dice de qué anime es, el capítulo y el minuto. También puedes preguntarle "¿de qué capítulo es esta escena?". Para eso necesita internet: manda los colores de unas escenas, 33 números por cada una, a [trace.moe](https://trace.moe), un buscador gratis. No manda el video, ni la imagen, ni el nombre del archivo. La primera vez pide permiso, y en **Proyecto, Seguridad** lo cambias cuando quieras.
+
+- Sale mejor con el capítulo original. Aguanta subtítulos, barras negras, un poco de zoom y cambios de color. Con videos recortados en vertical, muy editados o dibujos de fans casi nunca lo encuentra, y te lo dice.
+- trace.moe deja buscar unas 100 escenas gratis por día en cada conexión. Un video usa entre 3 y 14.
 
 **Deja afuera los subtítulos pegados:** si tus videos traen textos pintados en la imagen, acerca un poco cada escena para que no se vean, ni enteros ni cortados. "Todavía se ven" quita un poco más de borde, y "deja los subtítulos de los videos" los conserva. Un cartel en el medio de la imagen no se puede recortar: ahí conviene cambiar la escena.
 
 **Aprende de otros AMV:** muéstrale un edit que te guste y saca la receta: cada cuánto corta, si sigue los golpes, qué efectos y colores usa. No copia sus escenas.
 
-Trabaja dentro de tu equipo con reglas de edición, sin internet. Los videos no se suben a ningún lado.
+Trabaja dentro de tu equipo con reglas de edición. Los videos no se suben a ningún lado, y solo usa internet para reconocer un anime, si le das permiso.
 
 ## Subtítulos
 
@@ -65,7 +70,7 @@ No hay cuentas, servidor ni base de datos: los videos y los proyectos quedan en 
 | Protección | Cómo funciona |
 | --- | --- |
 | Solo corre el programa del editor | `index.html` lleva escrita la huella de su propio programa, y el navegador no corre ningún otro que se cuele en la página. |
-| No se conecta con otros sitios | La página solo puede pedir sus propios archivos, y las letras viajan adentro. La app de Android no tiene permiso para usar internet. |
+| Casi no usa internet | La página solo puede pedir sus propios archivos y hablar con el buscador de anime. En la app de Android, la ventana del editor está desconectada, y la única parte que sale a internet solo sabe mandarle a ese buscador los colores de una escena. Sin tu permiso no sale nada. trace.moe ve tu dirección de internet, como cualquier página que visitas. |
 | Un archivo no puede traer código | Los nombres, los subtítulos y los textos se limpian antes de mostrarse. |
 | Un proyecto de otro equipo no trae sorpresas | Se revisa dato por dato antes de abrirlo, nunca reemplaza lo que ya tienes, y si llegó roto o incompleto te lo dice. |
 | Un archivo trampa no lo traba | Hay un límite de tamaño para fotos, canciones, subtítulos e índices, y lo comprimido se corta si no termina nunca. |
@@ -78,7 +83,7 @@ En **Proyecto, Seguridad** el editor se ataca a sí mismo en el momento y muestr
 Todo esto cuida el editor, no la cuenta donde está guardado: quien entre a tu GitHub podría cambiar los archivos. Activa ahí la verificación en dos pasos.
 
 Huella SHA-256 de `Editor-AMV.apk`, para comprobar que es la original:
-<!--apk-->`2172027305475b2878c6890f6be2fe67b7fc9cf3263538c05e601c397674a281`
+<!--apk-->`c724fff2a2de364510a73f9df3df9ef6a7a568bac0cc4f0074391c45018f82e7`
 
 Firma de la app: <!--cert-->`057803d74f41e425cc33205e58afebd81d5a2012db417a4b7a996d965a6b5232`. Android no deja instalar encima una app que tenga otra firma.
 
@@ -90,12 +95,14 @@ Firma de la app: <!--cert-->`057803d74f41e425cc33205e58afebd81d5a2012db417a4b7a9
 | `traductor.bin` | El traductor de inglés a español |
 | `animes.bin` | La lista de anime que usa Michi |
 | `Editor-AMV.apk` | La app para Android |
-| `sw.js`, `manifest.json`, `icono.png` | Para instalarlo y que abra sin internet |
+| `sw5.js`, `manifest.json`, `icono.png` | Para instalarlo y que abra sin internet |
 
-Con internet se abre siempre el último `index.html` que subiste; sin internet, el último que se abrió. No hace falta tocar `sw.js`.
+Con internet se abre siempre el último `index.html` que subiste; sin internet, el último que se abrió. `sw.js` es de una versión anterior y ya no se usa: puedes borrarlo o dejarlo.
 Si cambias algo dentro de su `<script>`, cambia también la huella `sha256-…` que está al principio del archivo. Hasta que coincida la página no arranca, y la consola del navegador (F12) te muestra la nueva.
 
 ## Créditos
+
+Las escenas se buscan en [trace.moe](https://trace.moe), de soruly, con nombres de [AniList](https://anilist.co). La cuenta de los colores está hecha siguiendo a [trace.moe-id](https://github.com/soruly/trace.moe-id), © 2026 soruly, con licencia [MIT](https://github.com/soruly/trace.moe-id/blob/main/LICENSE). Sus [condiciones](https://github.com/soruly/trace.moe-api/blob/master/docs/terms.md) no dejan usar el buscador con fines comerciales sin su aprobación: si cobras por tus edits, pídele permiso o dile tú el nombre a Michi.
 
 `animes.bin` está hecho con datos de [anime-offline-database](https://github.com/manami-project/anime-offline-database), de manami-project, y su continuación de [cedya77](https://github.com/cedya77/anime-offline-database). Contiene información de esa base, que se ofrece con la licencia [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) y su contenido con la [DbCL 1.0](https://opendatacommons.org/licenses/dbcl/1-0/). `animes.bin` se comparte con esas mismas licencias. Cambios: sin títulos para adultos, géneros y temas en español, nombres para buscar, y listas de los mejores de cada género elegidas a mano. Es legible por programas: desde el byte 8 es un gzip que empieza con un índice en JSON.
 

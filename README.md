@@ -13,6 +13,10 @@ Pásale tus videos y una canción y pídele el edit con tus palabras: "hazme un 
 
 **Recuerda partes de los videos:** "guarda esta parte", "guarda del 1:20 al 1:35 del video 2", "usa mis partes", "no uses el opening, del 1:20 al 2:50". También recuerda dónde quedaste en cada capítulo.
 
+**Sabe de anime:** lleva adentro una lista de 36.921 títulos de anime, con sus temporadas, películas y especiales, y cómo se llaman en japonés, inglés y muchos en español. Dile "hazme un amv de Jujutsu Kaisen", "es de Your Name" o el nombre de un personaje conocido, y elige el estilo, los colores y los efectos que le van. Si el archivo trae el nombre, se da cuenta solo. También puedes preguntarle "¿cuántos capítulos tiene Naruto?", "recomiéndame un anime de carreras", "animes parecidos a Death Note" o "¿qué es un scenepack?". No reconoce el anime mirando la imagen, y los títulos para adultos no están en la lista.
+
+**Deja afuera los subtítulos pegados:** si tus videos traen textos pintados en la imagen, acerca un poco cada escena para que no se vean, ni enteros ni cortados. "Todavía se ven" quita un poco más de borde, y "deja los subtítulos de los videos" los conserva. Un cartel en el medio de la imagen no se puede recortar: ahí conviene cambiar la escena.
+
 **Aprende de otros AMV:** muéstrale un edit que te guste y saca la receta: cada cuánto corta, si sigue los golpes, qué efectos y colores usa. No copia sus escenas.
 
 Trabaja dentro de tu equipo con reglas de edición, sin internet. Los videos no se suben a ningún lado.
@@ -24,7 +28,7 @@ Trabaja dentro de tu equipo con reglas de edición, sin internet. Los videos no 
 - La letra de la canción se marca tocando un botón mientras suena.
 - Sirven para ver el capítulo entero o para ponerlos en el edit.
 
-No puede sacar subtítulos que ya están pegados en la imagen ni escribirlos escuchando el audio.
+No puede traducir los subtítulos que ya vienen pintados en la imagen, solo dejarlos afuera del edit, ni escribir subtítulos escuchando el audio.
 
 ## Seguir un edit en otro equipo
 
@@ -40,7 +44,7 @@ Llega todo: los cortes, las capas, la música y los otros audios, los textos, lo
 
 | Sección | Qué tiene |
 | --- | --- |
-| **Corte** | Cortes al ritmo de la canción, velocidad, curva de velocidad que se dibuja con el dedo y 8 curvas listas, cámara al revés, imagen congelada, copiar y pegar el estilo de un corte |
+| **Corte** | Cortes al ritmo de la canción, quitar un borde de arriba o de abajo, velocidad, curva de velocidad que se dibuja con el dedo y 8 curvas listas, cámara al revés, imagen congelada, copiar y pegar el estilo de un corte |
 | **Mover** | Lugar, tamaño, giro e inclinación en 3D con puntos clave y 10 tipos de curva, o la tuya dibujada con el dedo, 29 movimientos de un toque, recorte en 8 formas o dibujado con el dedo, quitar un fondo verde, 22 modos de mezcla, y hacer que un texto o una capa siga algo del video |
 | **Efectos** | 171 efectos con vista previa sobre tu propio video, hasta 8 a la vez en cada corte. Se elige si van siempre, en cada golpe, al empezar o al final, y su fuerza también se puede animar |
 | **Transición** | 83 maneras de pasar de una escena a otra: básicas, de cámara, con formas, fluidas, digitales, 3D, de anime y de luz |
@@ -65,7 +69,7 @@ No hay cuentas, servidor ni base de datos: los videos y los proyectos quedan en 
 | Un archivo no puede traer código | Los nombres, los subtítulos y los textos se limpian antes de mostrarse. |
 | Un proyecto de otro equipo no trae sorpresas | Se revisa dato por dato antes de abrirlo, nunca reemplaza lo que ya tienes, y si llegó roto o incompleto te lo dice. |
 | Un archivo trampa no lo traba | Hay un límite de tamaño para fotos, canciones, subtítulos e índices, y lo comprimido se corta si no termina nunca. |
-| El traductor es el original | Se compara con su huella cada vez que se carga. |
+| El traductor y la lista de anime son los originales | Se comparan con su huella antes de usarlos. |
 | No se puede meter en otra página | Ahí no arranca, para que nadie te engañe con toques escondidos. |
 | Cámara, micrófono y ubicación | Apagados. El dictado de la app lo hace Android. |
 
@@ -74,7 +78,7 @@ En **Proyecto, Seguridad** el editor se ataca a sí mismo en el momento y muestr
 Todo esto cuida el editor, no la cuenta donde está guardado: quien entre a tu GitHub podría cambiar los archivos. Activa ahí la verificación en dos pasos.
 
 Huella SHA-256 de `Editor-AMV.apk`, para comprobar que es la original:
-<!--apk-->`5abdbf3cfc79c24db8f04aae77b67592270443f826dadf8d91a0dbb759887894`
+<!--apk-->`2172027305475b2878c6890f6be2fe67b7fc9cf3263538c05e601c397674a281`
 
 Firma de la app: <!--cert-->`057803d74f41e425cc33205e58afebd81d5a2012db417a4b7a996d965a6b5232`. Android no deja instalar encima una app que tenga otra firma.
 
@@ -84,6 +88,7 @@ Firma de la app: <!--cert-->`057803d74f41e425cc33205e58afebd81d5a2012db417a4b7a9
 | --- | --- |
 | `index.html` | El editor completo |
 | `traductor.bin` | El traductor de inglés a español |
+| `animes.bin` | La lista de anime que usa Michi |
 | `Editor-AMV.apk` | La app para Android |
 | `sw.js`, `manifest.json`, `icono.png` | Para instalarlo y que abra sin internet |
 
@@ -91,6 +96,8 @@ Con internet se abre siempre el último `index.html` que subiste; sin internet, 
 Si cambias algo dentro de su `<script>`, cambia también la huella `sha256-…` que está al principio del archivo. Hasta que coincida la página no arranca, y la consola del navegador (F12) te muestra la nueva.
 
 ## Créditos
+
+`animes.bin` está hecho con datos de [anime-offline-database](https://github.com/manami-project/anime-offline-database), de manami-project, y su continuación de [cedya77](https://github.com/cedya77/anime-offline-database). Contiene información de esa base, que se ofrece con la licencia [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) y su contenido con la [DbCL 1.0](https://opendatacommons.org/licenses/dbcl/1-0/). `animes.bin` se comparte con esas mismas licencias. Cambios: sin títulos para adultos, géneros y temas en español, nombres para buscar, y listas de los mejores de cada género elegidas a mano. Es legible por programas: desde el byte 8 es un gzip que empieza con un índice en JSON.
 
 `traductor.bin` contiene, sin cambios, el motor [Bergamot Translator](https://github.com/browsermt/bergamot-translator) y el modelo inglés-español de [Firefox Translations](https://github.com/mozilla/firefox-translations), los dos con licencia [MPL 2.0](https://www.mozilla.org/MPL/2.0/).
 

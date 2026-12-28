@@ -11,6 +11,12 @@ En la compu usa Chrome o Edge. Para tenerlo como programa, abre la página y toc
 
 Pásale tus videos y una canción y pídele el edit con tus palabras: "hazme un edit triste de 30 segundos con lluvia". Mira los videos, busca dónde explota la canción, elige escenas sin repetirlas y corta sobre los golpes. Después le pides cambios: "más rápido", "sin temblor", "cambia la escena 3", "ponle fuego en el coro", "transiciones de cubo", "pantalla dividida", "mejora los colores", "velocity héroe", "nieve del segundo 5 al 10", "guárdalo en 4K". Cada video y cada escena llevan su número en pantalla, para que sepas cuál nombrar. Si algo no lo entiende, se lo muestras una vez con botones y lo aprende.
 
+**Viste cada escena como un editor de AMV:** un mismo color para todo el edit, luz y desenfoque que laten en los golpes, brasas, energía y polvo de estrellas detrás del personaje, cámara que nunca se queda quieta, barras que se mueven y pases que se funden. Le pides cambios igual que siempre: "otros colores", "ponlo en azul de luna", "más golpes de luz", "sin partículas", "sin barras", "menos efectos".
+
+**Escribe la letra de la canción en las escenas:** pégala en **Subtítulos**, toca un botón cuando empieza cada línea, y pídele "escribe la letra". Cada línea aparece cuando se canta, en el lugar donde menos tapa. También pone textos detrás del personaje: pon "LOVE" detrás del personaje.
+
+- Al personaje lo encuentra solo, sin fondo verde, y es aproximado: si el fondo se le parece mucho, puede tapar de más o de menos.
+
 **Recuerda partes de los videos:** "guarda esta parte", "guarda del 1:20 al 1:35 del video 2", "usa mis partes", "no uses el opening, del 1:20 al 2:50". También recuerda dónde quedaste en cada capítulo.
 
 **Sabe de anime:** lleva adentro una lista de 36.921 títulos de anime, con sus temporadas, películas y especiales, y cómo se llaman en japonés, inglés y muchos en español. Dile "hazme un amv de Jujutsu Kaisen", "es de Your Name" o el nombre de un personaje conocido, y elige el estilo, los colores y los efectos que le van. También puedes preguntarle "¿cuántos capítulos tiene Naruto?", "recomiéndame un anime de carreras", "animes parecidos a Death Note" o "¿qué es un scenepack?". Los títulos para adultos no están en la lista.
@@ -22,7 +28,7 @@ Pásale tus videos y una canción y pídele el edit con tus palabras: "hazme un 
 
 **Deja afuera los subtítulos pegados:** si tus videos traen textos pintados en la imagen, acerca un poco cada escena para que no se vean, ni enteros ni cortados. "Todavía se ven" quita un poco más de borde, y "deja los subtítulos de los videos" los conserva. Un cartel en el medio de la imagen no se puede recortar: ahí conviene cambiar la escena.
 
-**Aprende de otros AMV:** muéstrale un edit que te guste y saca la receta: cada cuánto corta, si sigue los golpes, qué efectos y colores usa. No copia sus escenas.
+**Aprende de otros AMV:** muéstrale un edit que te guste y saca la receta: cada cuánto corta, si sigue los golpes, qué colores usa, cuánta luz pone en los cortes, y si mueve las barras. Después le dices "hazlo así", o con más detalle: "hazlo como ese, de 20 segundos y en rosa". Arma el tuyo con esa manera. No copia sus escenas, y si el video trae el cartel de TikTok al final, no lo cuenta. Si ese video es horizontal y los tuyos también, el edit sale horizontal; para TikTok le dices "vertical".
 
 Trabaja dentro de tu equipo con reglas de edición. Los videos no se suben a ningún lado, y solo usa internet para reconocer un anime, si le das permiso.
 
@@ -51,17 +57,17 @@ Llega todo: los cortes, las capas, la música y los otros audios, los textos, lo
 | --- | --- |
 | **Corte** | Cortes al ritmo de la canción, quitar un borde de arriba o de abajo, velocidad, curva de velocidad que se dibuja con el dedo y 8 curvas listas, cámara al revés, imagen congelada, copiar y pegar el estilo de un corte |
 | **Mover** | Lugar, tamaño, giro e inclinación en 3D con puntos clave y 10 tipos de curva, o la tuya dibujada con el dedo, 29 movimientos de un toque, recorte en 8 formas o dibujado con el dedo, quitar un fondo verde, 22 modos de mezcla, y hacer que un texto o una capa siga algo del video |
-| **Efectos** | 171 efectos con vista previa sobre tu propio video, hasta 8 a la vez en cada corte. Se elige si van siempre, en cada golpe, al empezar o al final, y su fuerza también se puede animar |
-| **Transición** | 83 maneras de pasar de una escena a otra: básicas, de cámara, con formas, fluidas, digitales, 3D, de anime y de luz |
+| **Efectos** | 184 efectos con vista previa sobre tu propio video, hasta 8 a la vez en cada corte. Se elige si van siempre, en cada golpe, al empezar o al final, y su fuerza también se puede animar |
+| **Transición** | 95 maneras de pasar de una escena a otra: básicas, de cámara, con formas, fluidas, digitales, 3D, de anime y de luz |
 | **Color** | 44 filtros, 12 ajustes, color por color, curvas, archivos LUT `.cube`, mejorar solo e igualar con la escena anterior |
-| **Texto** | 37 animaciones, letra por letra, en arco, en 3D, con dos colores o con el video adentro de las letras |
+| **Texto** | 40 animaciones, letra por letra, en arco, en 3D, con dos colores, detrás del personaje o con el video adentro de las letras |
 | **Capas** | Hasta 40: videos y fotos encima, formas, dibujos de anime, emojis, dibujo a mano que aparece solo, capas de ajuste y pantalla dividida |
 | **Música** | Ritmo automático o marcado a mano, 6 versiones más de la canción (lenta con eco, acelerada, 8D…), 18 efectos de sonido, otros audios con 9 efectos de voz, y la música puede bajar sola mientras alguien habla |
 | **Exportar** | MP4 desde 480p hasta 4K, de 24 a 60 cuadros, GIF, o una foto de lo que se ve. Cada equipo muestra las calidades que puede grabar |
 
 También hay nieve, pétalos y otras partículas, partes guardadas de los videos y varios proyectos a la vez.
 
-**Lo que no hace:** recortar a una persona sin fondo verde, inventar cuadros para una cámara lenta más fluida, ni escribir subtítulos escuchando el audio.
+**Lo que no hace:** recortar con precisión a una persona sin fondo verde, inventar cuadros para una cámara lenta más fluida, ni escribir subtítulos escuchando el audio.
 
 ## Seguridad
 
@@ -83,7 +89,7 @@ En **Proyecto, Seguridad** el editor se ataca a sí mismo en el momento y muestr
 Todo esto cuida el editor, no la cuenta donde está guardado: quien entre a tu GitHub podría cambiar los archivos. Activa ahí la verificación en dos pasos.
 
 Huella SHA-256 de `Editor-AMV.apk`, para comprobar que es la original:
-<!--apk-->`c724fff2a2de364510a73f9df3df9ef6a7a568bac0cc4f0074391c45018f82e7`
+<!--apk-->`f38b97d6e8ebe33adbef0c0c0074d53a9174f5dff9302bd67ab43b8001e5ca27`
 
 Firma de la app: <!--cert-->`057803d74f41e425cc33205e58afebd81d5a2012db417a4b7a996d965a6b5232`. Android no deja instalar encima una app que tenga otra firma.
 
@@ -108,4 +114,4 @@ Las escenas se buscan en [trace.moe](https://trace.moe), de soruly, con nombres 
 
 `traductor.bin` contiene, sin cambios, el motor [Bergamot Translator](https://github.com/browsermt/bergamot-translator) y el modelo inglés-español de [Firefox Translations](https://github.com/mozilla/firefox-translations), los dos con licencia [MPL 2.0](https://www.mozilla.org/MPL/2.0/).
 
-Las letras van dentro de `index.html`: Barlow Semi Condensed, Anton, Bangers, Dela Gothic One, Caveat, Pacifico, Cinzel, Orbitron, Creepster, Press Start 2P y Shippori Mincho, con licencia [SIL OFL 1.1](https://openfontlicense.org), y Permanent Marker, con licencia [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). Los nombres de sus autores están escritos dentro de cada letra.
+Las letras van dentro de `index.html`: Barlow Semi Condensed, Anton, Bangers, Dela Gothic One, Caveat, Pacifico, Cinzel, Orbitron, Creepster, Press Start 2P, Shippori Mincho, Kalam y Bad Script, con licencia [SIL OFL 1.1](https://openfontlicense.org), y Permanent Marker, con licencia [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). Los nombres de sus autores están escritos dentro de cada letra.

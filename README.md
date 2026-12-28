@@ -9,7 +9,7 @@ En la compu usa Chrome o Edge. Para tenerlo como programa, abre la página y toc
 
 ## Michi, el gato editor
 
-Pásale tus videos y una canción y pídele el edit con tus palabras: "hazme un edit triste de 30 segundos con lluvia". Mira los videos, busca dónde explota la canción, elige escenas sin repetirlas y corta sobre los golpes. Después le pides cambios: "más rápido", "sin temblor", "cambia la escena 3", "ponle pétalos en el coro", "nieve del segundo 5 al 10", "guárdalo en 1080". Cada video y cada escena llevan su número en pantalla, para que sepas cuál nombrar. Si algo no lo entiende, se lo muestras una vez con botones y lo aprende.
+Pásale tus videos y una canción y pídele el edit con tus palabras: "hazme un edit triste de 30 segundos con lluvia". Mira los videos, busca dónde explota la canción, elige escenas sin repetirlas y corta sobre los golpes. Después le pides cambios: "más rápido", "sin temblor", "cambia la escena 3", "ponle fuego en el coro", "transiciones de cubo", "pantalla dividida", "mejora los colores", "velocity héroe", "nieve del segundo 5 al 10", "guárdalo en 4K". Cada video y cada escena llevan su número en pantalla, para que sepas cuál nombrar. Si algo no lo entiende, se lo muestras una vez con botones y lo aprende.
 
 **Recuerda partes de los videos:** "guarda esta parte", "guarda del 1:20 al 1:35 del video 2", "usa mis partes", "no uses el opening, del 1:20 al 2:50". También recuerda dónde quedaste en cada capítulo.
 
@@ -34,11 +34,25 @@ Cada equipo guarda sus propios proyectos. Para pasar uno a otro celular o a la c
 2. Mándalo al otro equipo por Quick Share, WhatsApp, un cable o la nube.
 3. Allá abre el editor, toca **Proyecto**, después **Traer de otro equipo**, y elige ese archivo.
 
-Llega todo: los cortes, la música, los textos, los subtítulos y lo que Michi ya había mirado. Si allá había un proyecto con el mismo nombre, se quedan los dos y el nuevo lleva un 2. El archivo también sirve como copia de seguridad, y es un `.zip` común: en la compu se pueden sacar los videos de adentro.
+Llega todo: los cortes, las capas, la música y los otros audios, los textos, los subtítulos y lo que Michi ya había mirado. Los dos equipos tienen que tener la misma versión del editor. Si allá había un proyecto con el mismo nombre, se quedan los dos y el nuevo lleva un 2. El archivo también sirve como copia de seguridad, y es un `.zip` común: en la compu se pueden sacar los videos de adentro.
 
-## A mano
+## Las herramientas, a mano
 
-Línea de tiempo, cortes al ritmo, velocity, cámara al revés, 24 efectos, 24 transiciones, 20 filtros, nieve, pétalos y otras partículas, texto animado, efectos de sonido, partes guardadas, varios proyectos y exportación en MP4 hasta 1080p y 60 cuadros.
+| Sección | Qué tiene |
+| --- | --- |
+| **Corte** | Cortes al ritmo de la canción, velocidad, curva de velocidad que se dibuja con el dedo y 8 curvas listas, cámara al revés, imagen congelada, copiar y pegar el estilo de un corte |
+| **Mover** | Lugar, tamaño, giro e inclinación en 3D con puntos clave y 10 tipos de curva, o la tuya dibujada con el dedo, 29 movimientos de un toque, recorte en 8 formas o dibujado con el dedo, quitar un fondo verde, 22 modos de mezcla, y hacer que un texto o una capa siga algo del video |
+| **Efectos** | 171 efectos con vista previa sobre tu propio video, hasta 8 a la vez en cada corte. Se elige si van siempre, en cada golpe, al empezar o al final, y su fuerza también se puede animar |
+| **Transición** | 83 maneras de pasar de una escena a otra: básicas, de cámara, con formas, fluidas, digitales, 3D, de anime y de luz |
+| **Color** | 44 filtros, 12 ajustes, color por color, curvas, archivos LUT `.cube`, mejorar solo e igualar con la escena anterior |
+| **Texto** | 37 animaciones, letra por letra, en arco, en 3D, con dos colores o con el video adentro de las letras |
+| **Capas** | Hasta 40: videos y fotos encima, formas, dibujos de anime, emojis, dibujo a mano que aparece solo, capas de ajuste y pantalla dividida |
+| **Música** | Ritmo automático o marcado a mano, 6 versiones más de la canción (lenta con eco, acelerada, 8D…), 18 efectos de sonido, otros audios con 9 efectos de voz, y la música puede bajar sola mientras alguien habla |
+| **Exportar** | MP4 desde 480p hasta 4K, de 24 a 60 cuadros, GIF, o una foto de lo que se ve. Cada equipo muestra las calidades que puede grabar |
+
+También hay nieve, pétalos y otras partículas, partes guardadas de los videos y varios proyectos a la vez.
+
+**Lo que no hace:** recortar a una persona sin fondo verde, inventar cuadros para una cámara lenta más fluida, ni escribir subtítulos escuchando el audio.
 
 ## Seguridad
 
@@ -60,7 +74,7 @@ En **Proyecto, Seguridad** el editor se ataca a sí mismo en el momento y muestr
 Todo esto cuida el editor, no la cuenta donde está guardado: quien entre a tu GitHub podría cambiar los archivos. Activa ahí la verificación en dos pasos.
 
 Huella SHA-256 de `Editor-AMV.apk`, para comprobar que es la original:
-<!--apk-->`31162394f4ce201d7c2eeca6cd09c7317cf6aa25c5fef0a8e8ebcc8fd6c68d7e`
+<!--apk-->`5abdbf3cfc79c24db8f04aae77b67592270443f826dadf8d91a0dbb759887894`
 
 Firma de la app: <!--cert-->`057803d74f41e425cc33205e58afebd81d5a2012db417a4b7a996d965a6b5232`. Android no deja instalar encima una app que tenga otra firma.
 

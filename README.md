@@ -9,15 +9,23 @@ En la compu usa Chrome o Edge. Para tenerlo como programa, abre la página y toc
 
 ## Michi, el gato editor
 
-Pásale tus videos y una canción y pídele el edit con tus palabras: "hazme un edit triste de 30 segundos con lluvia". Mira los videos, busca dónde explota la canción, elige escenas sin repetirlas y corta sobre los golpes. Después le pides cambios: "más rápido", "sin temblor", "cambia la escena 3", "ponle fuego en el coro", "transiciones de cubo", "pantalla dividida", "mejora los colores", "velocity héroe", "nieve del segundo 5 al 10", "guárdalo en 4K". Cada video y cada escena llevan su número en pantalla, para que sepas cuál nombrar. Si algo no lo entiende, se lo muestras una vez con botones y lo aprende.
+Pásale tus videos y una canción y pídele el edit con tus palabras: "hazme un edit triste de 30 segundos con lluvia". Mira los videos, busca dónde explota la canción, elige escenas sin repetirlas y corta sobre los golpes. Si no le dices otra cosa, sale vertical y de unos 30 segundos, para TikTok. Después le pides cambios: "más rápido", "sin temblor", "cambia la escena 3", "ponle fuego en el coro", "transiciones de cubo", "pantalla dividida", "mejora los colores", "velocity héroe", "nieve del segundo 5 al 10", "guárdalo en 4K". Cada video y cada escena llevan su número en pantalla, para que sepas cuál nombrar. Si algo no lo entiende, se lo muestras una vez con botones y lo aprende.
 
-**Viste cada escena como un editor de AMV:** un mismo color para todo el edit, luz y desenfoque que laten en los golpes, brasas, energía y polvo de estrellas detrás del personaje, cámara que nunca se queda quieta, barras que se mueven y pases que se funden. Le pides cambios igual que siempre: "otros colores", "ponlo en azul de luna", "más golpes de luz", "sin partículas", "sin barras", "menos efectos".
+**Elige escenas donde se ve a alguien.** Deja para el final las hojas escritas, el humo, los destellos, los peluches y los cuartos vacíos, y cuida más los primeros segundos. Si un video trae barras negras, las recorta, y si es un pedazo de otro AMV, esquiva las partes que ya tienen glitch o los colores corridos. Si no hay nada mejor, igual usa esas escenas.
 
-**Modo Viral:** un botón que prepara el edit para TikTok, Reels y Shorts. Lo pone vertical y a pantalla completa, empieza con una escena corta y con movimiento, hace que la canción explote a los 3 segundos, quita el negro y los destellos del comienzo, calma los cortes si van demasiado rápido, y deja un final que empalma con el principio. Michi te cuenta solo lo que cambió. Respeta lo que ya le pediste, como "sin efectos" o una parte de la canción, y con **Deshacer** vuelve a como estaba. También se lo puedes decir: "modo viral de 15 segundos", "hazlo viral y romántico", "quita el modo viral".
+**Escucha dónde cantan:** la música entra cuando empieza una frase y sale cuando termina, sin cortar la voz. Por eso un edit de 30 segundos puede durar 27 o 33. Si marcaste la letra en **Subtítulos**, usa esos tiempos. Con gritos, coros o una voz muy tapada puede fallar.
 
-**Encuentra las caras de anime** en tus videos, para que un edit vertical no las corte y para empezar con un personaje. Solo sabe que hay una cara, no de quién es, y lo hace en tu equipo. A veces se le escapa una de costado, muy chica o tapada.
+**Viste cada escena como un editor de AMV:** un mismo color para todo el edit, cortes secos sobre los golpes, una cámara que no se queda quieta, y brasas, energía o polvo de estrellas suaves, lejos de las caras. Ningún destello deja la pantalla en blanco. En los estilos tranquilos no pone glitch, destellos ni contornos de neón. Le pides cambios igual que siempre: "otros colores", "ponlo en azul de luna", "más golpes de luz", "sin partículas", "menos efectos".
 
-**Escribe la letra de la canción en las escenas:** pégala en **Subtítulos**, toca un botón cuando empieza cada línea, y pídele "escribe la letra". Cada línea aparece cuando se canta, en el lugar donde menos tapa. También pone textos detrás del personaje: pon "LOVE" detrás del personaje.
+**Mejóralo:** un botón que primero mira qué está flojo y corrige solo eso: un comienzo lento, demasiados cortes o muy pocos, escenas repetidas, la canción que explota tarde, o que entra o sale en medio de una frase. Si el edit dura más de 38 segundos y repite escenas, lo deja en unos 30. Después te cuenta qué cambió y te ofrece agregar una frase o la letra.
+
+**Modo Viral:** un botón que prepara el edit para TikTok, Reels y Shorts. Lo pone vertical y a pantalla completa, empieza con una escena corta y con movimiento, hace que la canción explote a los 3 o 4 segundos, quita el negro y los destellos del comienzo, calma los cortes si van demasiado rápido, y deja un final que empalma con el principio. Michi te cuenta solo lo que cambió. Respeta lo que ya le pediste, como "sin efectos" o una parte de la canción, y con **Deshacer** vuelve a como estaba. También se lo puedes decir: "modo viral de 15 segundos", "hazlo viral y romántico", "quita el modo viral".
+
+**Encuentra las caras de anime** en tus videos, para que un edit vertical no las corte y para empezar con un personaje. En los cortes que pones tú también encuadra solo, y en **Corte** y en **Mover** está el botón **Seguir a la cara**. Lo que mueves a mano se queda donde lo dejaste. Solo sabe que hay una cara, no de quién es, y lo hace en tu equipo. A veces se le escapa una muy chica o tapada.
+
+**La frase del comienzo** va chica, con sombra y arriba, o abajo si ahí hay una cabeza: "pon la frase No te rindas al principio".
+
+**Escribe la letra de la canción en las escenas:** pégala en **Subtítulos**, toca un botón cuando empieza cada línea, y pídele "escribe la letra". Con "ponla como subtítulos" queda abajo, lejos de los botones de TikTok. Cada línea aparece cuando se canta, en el lugar donde menos tapa. También pone textos detrás del personaje: pon "LOVE" detrás del personaje.
 
 - Al personaje lo encuentra solo, sin fondo verde, y es aproximado: si el fondo se le parece mucho, puede tapar de más o de menos.
 
@@ -93,7 +101,7 @@ En **Proyecto, Seguridad** el editor se ataca a sí mismo en el momento y muestr
 Todo esto cuida el editor, no la cuenta donde está guardado: quien entre a tu GitHub podría cambiar los archivos. Activa ahí la verificación en dos pasos.
 
 Huella SHA-256 de `Editor-AMV.apk`, para comprobar que es la original:
-<!--apk-->`62d28b9991719f4cf1217b12e83c9ed9d1e014a6e8ef6b79941e64c726092a29`
+<!--apk-->`1883ee9769c8e9947ac5e369ad9e0602f93550c90d8c8b9d1ff0e8370dae6c95`
 
 Firma de la app: <!--cert-->`057803d74f41e425cc33205e58afebd81d5a2012db417a4b7a996d965a6b5232`. Android no deja instalar encima una app que tenga otra firma.
 
@@ -114,7 +122,7 @@ Si cambias algo dentro de su `<script>`, cambia también la huella `sha256-…` 
 
 Las escenas se buscan en [trace.moe](https://trace.moe), de soruly, con nombres de [AniList](https://anilist.co). La cuenta de los colores está hecha siguiendo a [trace.moe-id](https://github.com/soruly/trace.moe-id), © 2026 soruly, con licencia [MIT](https://github.com/soruly/trace.moe-id/blob/main/LICENSE). Sus [condiciones](https://github.com/soruly/trace.moe-api/blob/master/docs/terms.md) no dejan usar el buscador con fines comerciales sin su aprobación: si cobras por tus edits, pídele permiso o dile tú el nombre a Michi.
 
-Las caras de anime se buscan con [lbpcascade_animeface](https://github.com/nagadomi/lbpcascade_animeface), © 2011 nagadomi, con licencia [MIT](https://github.com/nagadomi/lbpcascade_animeface/blob/master/lbpcascade_animeface.xml). La licencia completa está escrita dentro de `index.html`.
+Las caras de anime se buscan con los números de [light-anime-face-detector](https://github.com/cheese-roll/light-anime-face-detector), © 2020 Cheese Roll, basado en [LFFD](https://github.com/YonghaoHe/A-Light-and-Fast-Face-Detector-for-Edge-Devices), y en equipos viejos con [lbpcascade_animeface](https://github.com/nagadomi/lbpcascade_animeface), © 2011 nagadomi. Las voces de la canción, con los de [Silero VAD](https://github.com/snakers4/silero-vad), © 2020-present Silero Team. Los tres tienen licencia MIT, que está escrita completa dentro de `index.html`, y funcionan en tu equipo, sin internet.
 
 `animes.bin` está hecho con datos de [anime-offline-database](https://github.com/manami-project/anime-offline-database), de manami-project, y su continuación de [cedya77](https://github.com/cedya77/anime-offline-database). Contiene información de esa base, que se ofrece con la licencia [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) y su contenido con la [DbCL 1.0](https://opendatacommons.org/licenses/dbcl/1-0/). `animes.bin` se comparte con esas mismas licencias. Cambios: sin títulos para adultos, géneros y temas en español, nombres para buscar, y listas de los mejores de cada género elegidas a mano. Es legible por programas: desde el byte 8 es un gzip que empieza con un índice en JSON.
 

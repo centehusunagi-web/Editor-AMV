@@ -13,6 +13,10 @@ Pásale tus videos y una canción y pídele el edit con tus palabras: "hazme un 
 
 **Viste cada escena como un editor de AMV:** un mismo color para todo el edit, luz y desenfoque que laten en los golpes, brasas, energía y polvo de estrellas detrás del personaje, cámara que nunca se queda quieta, barras que se mueven y pases que se funden. Le pides cambios igual que siempre: "otros colores", "ponlo en azul de luna", "más golpes de luz", "sin partículas", "sin barras", "menos efectos".
 
+**Modo Viral:** un botón que prepara el edit para TikTok, Reels y Shorts. Lo pone vertical y a pantalla completa, empieza con una escena corta y con movimiento, hace que la canción explote a los 3 segundos, quita el negro y los destellos del comienzo, calma los cortes si van demasiado rápido, y deja un final que empalma con el principio. Michi te cuenta solo lo que cambió. Respeta lo que ya le pediste, como "sin efectos" o una parte de la canción, y con **Deshacer** vuelve a como estaba. También se lo puedes decir: "modo viral de 15 segundos", "hazlo viral y romántico", "quita el modo viral".
+
+**Encuentra las caras de anime** en tus videos, para que un edit vertical no las corte y para empezar con un personaje. Solo sabe que hay una cara, no de quién es, y lo hace en tu equipo. A veces se le escapa una de costado, muy chica o tapada.
+
 **Escribe la letra de la canción en las escenas:** pégala en **Subtítulos**, toca un botón cuando empieza cada línea, y pídele "escribe la letra". Cada línea aparece cuando se canta, en el lugar donde menos tapa. También pone textos detrás del personaje: pon "LOVE" detrás del personaje.
 
 - Al personaje lo encuentra solo, sin fondo verde, y es aproximado: si el fondo se le parece mucho, puede tapar de más o de menos.
@@ -28,7 +32,7 @@ Pásale tus videos y una canción y pídele el edit con tus palabras: "hazme un 
 
 **Deja afuera los subtítulos pegados:** si tus videos traen textos pintados en la imagen, acerca un poco cada escena para que no se vean, ni enteros ni cortados. "Todavía se ven" quita un poco más de borde, y "deja los subtítulos de los videos" los conserva. Un cartel en el medio de la imagen no se puede recortar: ahí conviene cambiar la escena.
 
-**Aprende de otros AMV:** muéstrale un edit que te guste y saca la receta: cada cuánto corta, si sigue los golpes, qué colores usa, cuánta luz pone en los cortes, y si mueve las barras. Después le dices "hazlo así", o con más detalle: "hazlo como ese, de 20 segundos y en rosa". Arma el tuyo con esa manera. No copia sus escenas, y si el video trae el cartel de TikTok al final, no lo cuenta. Si ese video es horizontal y los tuyos también, el edit sale horizontal; para TikTok le dices "vertical".
+**Aprende de otros AMV:** muéstrale un edit que te guste y saca la receta: cada cuánto corta, si sigue los golpes, qué colores usa, cuánta luz pone en los cortes, y si mueve las barras. Después le dices "hazlo así", o con más detalle: "hazlo como ese, de 20 segundos y en rosa". Arma el tuyo con esa manera. No copia sus escenas, y si el video trae el cartel de TikTok al final, no lo cuenta. Sale vertical, para TikTok; si lo quieres horizontal como ese video, se lo dices.
 
 Trabaja dentro de tu equipo con reglas de edición. Los videos no se suben a ningún lado, y solo usa internet para reconocer un anime, si le das permiso.
 
@@ -89,7 +93,7 @@ En **Proyecto, Seguridad** el editor se ataca a sí mismo en el momento y muestr
 Todo esto cuida el editor, no la cuenta donde está guardado: quien entre a tu GitHub podría cambiar los archivos. Activa ahí la verificación en dos pasos.
 
 Huella SHA-256 de `Editor-AMV.apk`, para comprobar que es la original:
-<!--apk-->`f38b97d6e8ebe33adbef0c0c0074d53a9174f5dff9302bd67ab43b8001e5ca27`
+<!--apk-->`62d28b9991719f4cf1217b12e83c9ed9d1e014a6e8ef6b79941e64c726092a29`
 
 Firma de la app: <!--cert-->`057803d74f41e425cc33205e58afebd81d5a2012db417a4b7a996d965a6b5232`. Android no deja instalar encima una app que tenga otra firma.
 
@@ -109,6 +113,8 @@ Si cambias algo dentro de su `<script>`, cambia también la huella `sha256-…` 
 ## Créditos
 
 Las escenas se buscan en [trace.moe](https://trace.moe), de soruly, con nombres de [AniList](https://anilist.co). La cuenta de los colores está hecha siguiendo a [trace.moe-id](https://github.com/soruly/trace.moe-id), © 2026 soruly, con licencia [MIT](https://github.com/soruly/trace.moe-id/blob/main/LICENSE). Sus [condiciones](https://github.com/soruly/trace.moe-api/blob/master/docs/terms.md) no dejan usar el buscador con fines comerciales sin su aprobación: si cobras por tus edits, pídele permiso o dile tú el nombre a Michi.
+
+Las caras de anime se buscan con [lbpcascade_animeface](https://github.com/nagadomi/lbpcascade_animeface), © 2011 nagadomi, con licencia [MIT](https://github.com/nagadomi/lbpcascade_animeface/blob/master/lbpcascade_animeface.xml). La licencia completa está escrita dentro de `index.html`.
 
 `animes.bin` está hecho con datos de [anime-offline-database](https://github.com/manami-project/anime-offline-database), de manami-project, y su continuación de [cedya77](https://github.com/cedya77/anime-offline-database). Contiene información de esa base, que se ofrece con la licencia [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) y su contenido con la [DbCL 1.0](https://opendatacommons.org/licenses/dbcl/1-0/). `animes.bin` se comparte con esas mismas licencias. Cambios: sin títulos para adultos, géneros y temas en español, nombres para buscar, y listas de los mejores de cada género elegidas a mano. Es legible por programas: desde el byte 8 es un gzip que empieza con un índice en JSON.
 
